@@ -1,0 +1,14 @@
+com\example\demo\service\UserService.class
+com\example\demo\controller\ApplicationController.class
+com\example\demo\service\CustomUserDetailsService.class
+com\example\demo\model\User.class
+com\example\demo\controller\DashboardController.class
+com\example\demo\service\JobService.class
+com\example\demo\repository\JobRepository.class
+com\example\demo\repository\UserRepository.class
+com\example\demo\JobportalBackend11Application.class
+com\example\demo\repository\ApplicationRepository.class
+com\example\demo\controller\JobController.class
+com\example\demo\controller\UserController.class
+com\example\demo\model\Application.class
+com\example\demo\model\Job.class
